@@ -28,6 +28,10 @@ The thousands of companies where "the security program" is one person with a spr
 
 ![Risk register with interactive heatmap](docs/screenshots/02-risks.png)
 
+## Demo data
+
+The demo company that **Load demo company** adds, and the screenshots in this README, are hardcoded samples that only show how the tool works. Every brand, domain and organisation in them is fictional.
+
 ## More screenshots
 
 | Controls assessment | Policy generator | Executive report |
