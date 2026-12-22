@@ -109,6 +109,6 @@ The [About page](https://siteq8.github.io/Diwan/about/) shows where each of thes
 </div>
 <!-- /about -->
 
-## License
+## Licence
 
 MIT. See [LICENSE](LICENSE).
