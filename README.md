@@ -1,68 +1,114 @@
-# Diwan · ديوان
+<!-- logo -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="about/logo-dark.svg">
+    <img src="about/logo.svg" height="84" alt="Diwan">
+  </picture>
+</p>
+<!-- /logo -->
 
-**The cybersecurity program office every company should have, in a single file.**
+# Diwan
 
-*Diwan* (ديوان) is the historical Arabic word for the administrative registry of governance. This Diwan is exactly that for your security program: one place to run risk, assets, controls, incidents, vendors, actions, policies and executive reporting، with **no backend, no account, no telemetry**. Everything lives in your browser and exports to a single JSON file.
+In Arabic a diwan (ديوان) was the office that kept the registers of the state. This one keeps the registers of a small security team: risks, assets, controls, incidents, vendors and actions, with drafts of eight policies and a report for leadership.
 
-🔗 **Live app:** https://siteq8.github.io/Diwan/, press **Load demo company** to explore with realistic data.
+[![The dashboard with its sample company: the matrix of open risks and the maturity of six functions](about/shot-en.webp)](https://siteq8.github.io/Diwan/)
 
-![Diwan dashboard](docs/screenshots/01-dashboard.png)
+The whole tool is one page, `index.html`. It has no server, no account and no tracking, and what you write stays in your browser.
 
-## Who it's for
+## Open it
 
-The thousands of companies where "the security program" is one person with a spreadsheet: SMEs, startups, subsidiaries, school districts, non-profits, anyone who needs the discipline of a GRC platform without the six-figure license. It's also a clean sandbox for consultants and a teaching tool for building a program from zero.
+Go to [siteq8.github.io/Diwan](https://siteq8.github.io/Diwan/), or open `index.html` from a clone. It starts with an invented company, so that you can look around. Press **Start your own register** when you are ready, and then:
 
-## Nine modules, one file
+1. Name the organisation and the person who leads its security.
+2. List ten assets the business cannot do without.
+3. Write down ten risks, the ones that worry you most.
+4. Score the 22 categories of NIST CSF 2.0, honestly.
+5. Read the report. It is your first picture of where you stand.
 
-| Module | What it does |
+## What is in it
+
+| View | What it holds |
 |---|---|
-| **Dashboard** | Live posture score, open risks/incidents/overdue actions, mini heatmap, maturity bars by CSF function |
-| **Risk register** | 5×5 likelihood × impact scoring with an interactive heatmap, click any cell to filter; treatment, owner, status, due date |
-| **Asset inventory** | Systems, data, SaaS, fleets and facilities with owners and criticality |
-| **Controls (NIST CSF 2.0)** | Score all 22 categories 0-5 on a maturity scale; the posture score is derived live |
-| **Incident log** | Severity, status (open → contained → resolved), lead, timeline notes |
-| **Vendor register** | Third parties tiered by risk and data access, with review dates |
-| **Action plan** | The living POA&M: every decision becomes an action with an owner and a date; overdue items are flagged everywhere |
-| **Policy generator** | 8 starter policies (AUP, passwords/MFA, incident response, backup, access control, remote work, vendor security, data classification) auto-filled with your org details; download as Markdown or print |
-| **Executive report** | Board-ready status report generated from live data: posture, weakest functions, top risks, incidents, asks, print to PDF |
+| Dashboard | The matrix of open risks, the maturity of the six functions, the five highest risks and the next five dates |
+| Executive report | A short report written from the registers, to print or save as PDF |
+| Risks | Likelihood, impact, treatment, owner, status and target date. A number in the matrix shows its risks alone |
+| Assets | Systems, data, services and sites, with an owner and how critical each one is |
+| Controls | The 22 categories of NIST CSF 2.0, each with a score from 0 to 5 |
+| Incidents | Severity, status, who leads, and what was done |
+| Vendors | What each one can reach, its risk tier and its next review |
+| Action plan | What has to be done, by whom and by when, with the late ones marked |
+| Policies | Acceptable use, passwords, incident response, backup, access control, remote work, vendors and data classification, to download as Markdown or print |
+| Data and settings | The name of the organisation, the backup, the sample company and the way to erase everything |
 
-![Risk register with interactive heatmap](docs/screenshots/02-risks.png)
+![The controls view: the categories of the Govern function with their scores](docs/screenshots/controls.webp)
 
-## Demo data
+## How it counts
 
-The demo company that **Load demo company** adds, and the screenshots in this README, are hardcoded samples that only show how the tool works. Every brand, domain and organisation in them is fictional.
+- **A risk** scores likelihood times impact, each from 1 to 5, before the treatment. A score up to 4 is low, from 5 medium, from 10 high and from 16 critical.
+- **A control** scores from 0 to 5: not performed, ad hoc, repeatable, defined, managed and measured, optimised. The scale is a common one for maturity. NIST CSF does not define it.
+- **The percentage** on the dashboard is the sum of the 22 scores out of the highest possible sum.
 
-## More screenshots
+![The report: where the company stands, its risks and its incidents](docs/screenshots/report.webp)
 
-| Controls assessment | Policy generator | Executive report |
-|---|---|---|
-| ![Controls](docs/screenshots/03-controls.png) | ![Policies](docs/screenshots/04-policies.png) | ![Report](docs/screenshots/05-report.png) |
+## Your data
 
-## Data model & privacy
+- The register is kept in the storage of your browser, which the browser or its user can clear. Export a backup after every session that matters.
+- The backup is one JSON file. It moves the register to another browser, or hands it to a colleague or an auditor.
+- An imported file is read field by field as plain text, so a file from somebody else cannot run anything in the page.
+- The sample company is never stored and never mixes with your register.
 
-- **Storage:** everything is kept in `localStorage` in *your* browser. Nothing is transmitted anywhere, ever. The app works fully offline once loaded.
-- **Backup / portability:** *Data & settings → Export JSON backup* produces one portable file containing the whole program. Import it on another machine, or hand it to your auditor.
-- **Caveat:** browser storage is per-browser and can be cleared by the user or OS, treat the JSON export as your system of record and back it up on your schedule.
+## Limits
 
-## Getting started
+- It is made for one person in one browser. It has no accounts, no sharing and no history of changes.
+- There is one score for each risk, and no second one after the treatment.
+- The descriptions of the NIST categories are short, in our own words. The [framework](https://www.nist.gov/cyberframework) has the full text.
+- The policies are first drafts. Fit them to your laws, your regulator and your business before you adopt them.
+- The page is in English only.
 
-1. Open the [live app](https://siteq8.github.io/Diwan/) (or clone and open `index.html`: no build step).
-2. Set your organization name and security lead under **Data & settings**.
-3. Inventory your top 10 assets, add your top 10 risks, score the 22 CSF categories honestly.
-4. Print the **Executive report**: you now have a defensible security program snapshot.
+<!-- about -->
+## The author and the book
 
-## Design notes
+<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-Single-file vanilla HTML/CSS/JS. No frameworks, no build, no dependencies beyond Google Fonts. Typography: Fraunces / Instrument Sans / Spline Sans Mono, with an Amiri ديوان wordmark. The maturity scale follows the common 0-5 CMM convention; risk bands follow the standard 5×5 convention (1-4 Low, 5-9 Medium, 10-15 High, 16-25 Critical).
+Diwan is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-## Disclaimer
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The example risks and policies live here, in one invented company. When a framework or a rule changes, they are corrected here first and the next edition takes them from there. It adds:
 
-Diwan structures your program; it doesn't replace professional judgment. Policy templates are starting points, adapt them to your legal, regulatory and business context before adoption.
+- The 22 categories of NIST CSF 2.0, scored one by one to see where a programme stands (chapter 4, Laws, Regulations, and Standards)
+- A risk register with a five by five matrix, for readers to fill with a case of their own (chapter 5, Principles of Security Engineering and Risk)
+- An incident log and an action plan, where each action names the incident behind it (chapter 19, Security Operations, Threat Intelligence and Incident Response)
+- A short report to leadership, written from the registers as they stand today (chapter 21, People, Culture and Workforce)
 
-## Author
+The [About page](https://siteq8.github.io/Diwan/about/) shows where each of these lands in the book.
 
-**Ali AlEnezi**, [3li.info](https://3li.info) · [@SiteQ8](https://github.com/SiteQ8)
+<br clear="both">
 
-Sister projects: [Ghirbal](https://siteq8.github.io/Ghirbal/) (IOC sieve) · [NCA-ECC-Crosswalk](https://siteq8.github.io/NCA-ECC-Crosswalk/) (framework mapping) · [LLM-DFIR](https://siteq8.github.io/LLM-DFIR)
+<div dir="rtl">
 
-MIT License
+## عن الأداة والكتاب
+
+<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+
+ديوان يجمع سجلات الفريق الأمني الصغير في صفحة واحدة، من المخاطر والأصول إلى الحوادث والموردين وخطة العمل، ومعها مسودات ثماني سياسات وتقرير يرفع إلى الإدارة.
+
+أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+
+تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+
+أمثلة المخاطر والسياسات محفوظة هنا في شركة واحدة متخيلة، فإذا تغير إطار أو حكم عدلت الأمثلة أولا، ثم أخذت منها الطبعة التالية.
+
+- سجل مخاطر بمصفوفة خمسة في خمسة، يحل فيه القارئ تمارين الفصل بأرقامه (الفصل 3، إدارة المخاطر)
+- فئات إطار NIST CSF 2.0 وعددها 22، يعطي القارئ كلا منها درجة فيعرف أين يقف برنامجه (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
+- تقرير قصير يرفع إلى الإدارة، يكتب من السجلات كما هي اليوم (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
+- سجل حوادث وخطة عمل، يربط القارئ فيهما كل إجراء بالحادثة التي أوجبته (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
+
+في [صفحة عن الأداة](https://siteq8.github.io/Diwan/about/ar/) موضع كل إضافة من فصول الكتاب.
+
+<br clear="both">
+
+</div>
+<!-- /about -->
+
+## License
+
+MIT. See [LICENSE](LICENSE).
