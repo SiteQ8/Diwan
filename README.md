@@ -72,7 +72,7 @@ Go to [siteq8.github.io/Diwan](https://siteq8.github.io/Diwan/), or open `index.
 
 Diwan is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The book’s examples of risks and policies belong to one invented company kept in Diwan, so they stay consistent from one edition to the next and change together when a framework or a rule changes. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). Diwan keeps its example risks and policies in one invented company. They change together when a framework or a rule changes, and the next edition of the book takes its examples from there. It adds:
 
 - The 22 categories of NIST CSF 2.0, scored one by one to see where a programme stands (chapter 4, Laws, Regulations, and Standards)
 - A risk register with a five by five matrix, for readers to fill with a case of their own (chapter 5, Principles of Security Engineering and Risk)
@@ -95,7 +95,7 @@ The [About page](https://siteq8.github.io/Diwan/about/) shows where each of thes
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-أمثلة الكتاب عن المخاطر والسياسات تخص شركة واحدة متخيلة محفوظة في ديوان، فتبقى متسقة من طبعة إلى طبعة وتعدل معا إذا تغير إطار أو حكم.
+أمثلة المخاطر والسياسات محفوظة في ديوان لشركة واحدة متخيلة، فتعدل كلها إذا تغير إطار أو حكم، وتأخذ الطبعة التالية أمثلتها منه.
 
 - سجل مخاطر بمصفوفة خمسة في خمسة، يحل فيه القارئ تمارين الفصل بأرقامه (الفصل 3، إدارة المخاطر)
 - فئات إطار NIST CSF 2.0 وعددها 22، يعطي القارئ كلا منها درجة فيعرف مستوى برنامجه (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
