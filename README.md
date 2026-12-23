@@ -1,23 +1,20 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="about/logo-dark.svg">
-    <img src="about/logo.svg" height="84" alt="Diwan">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="about/mark.svg" width="36" height="36" alt="" align="center"> Diwan
 
-# Diwan
+<!-- film -->
+![Ten seconds of Diwan: a red number in the matrix is opened, the likelihood of its risk goes from 4 to 2, and the report says one critical risk instead of two](about/flow.gif)
+
+A small security team’s registers on one page, from risks to policies.
+
+**[Open it](https://siteq8.github.io/Diwan/)** | [How it works](https://siteq8.github.io/Diwan/about/) | [بالعربية](#بالعربية)
+<!-- /film -->
 
 In Arabic a diwan (ديوان) was the office that kept the registers of the state. This one keeps the registers of a small security team: risks, assets, controls, incidents, vendors and actions, with drafts of eight policies and a report for leadership.
 
-[![The dashboard with its sample company: the matrix of open risks and the maturity of six functions](about/shot-en.webp)](https://siteq8.github.io/Diwan/)
+The whole tool is one page, `index.html`. It has no server, no account and no tracking, and what you write stays in your browser. A clone opened from your own disk works too.
 
-The whole tool is one page, `index.html`. It has no server, no account and no tracking, and what you write stays in your browser.
+## Begin
 
-## Open it
-
-Go to [siteq8.github.io/Diwan](https://siteq8.github.io/Diwan/), or open `index.html` from a clone. It starts with an invented company, so that you can look around. Press **Start your own register** when you are ready, and then:
+It starts with an invented company, so that you can look around. Press **Start your own register** when you are ready, and then:
 
 1. Name the organisation and the person who leads its security.
 2. List ten assets the business cannot do without.
@@ -66,43 +63,31 @@ Go to [siteq8.github.io/Diwan](https://siteq8.github.io/Diwan/), or open `index.
 - The page is in English only.
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-Diwan is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+The risk register in Chapter 5 of my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), has the columns of this one, so readers can fill one here with a case of their own. The NIST categories go with Chapter 4, and the incidents and the action plan with Chapter 19.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). Diwan keeps its example risks and policies in one invented company. They change together when a framework or a rule changes, and the next edition of the book takes its examples from there. It adds:
-
-- The 22 categories of NIST CSF 2.0, scored one by one to see where a programme stands (chapter 4, Laws, Regulations, and Standards)
-- A risk register with a five by five matrix, for readers to fill with a case of their own (chapter 5, Principles of Security Engineering and Risk)
-- An incident log and an action plan, where each action names the incident behind it (chapter 19, Security Operations, Threat Intelligence and Incident Response)
-- A short report to leadership, written from the registers as they stand today (chapter 21, People, Culture and Workforce)
-
-The [About page](https://siteq8.github.io/Diwan/about/) shows where each of these lands in the book.
+Diwan is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## بالعربية
 
-<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<!-- film-ar -->
+سجلات فريق أمني صغير في صفحة واحدة، من المخاطر إلى السياسات.
 
-يجمع ديوان سجلات الفريق الأمني الصغير في صفحة واحدة، من المخاطر والأصول إلى الحوادث والموردين وخطة العمل، وفيه مسودات ثماني سياسات وتقرير يرفع إلى الإدارة.
+**[افتحها](https://siteq8.github.io/Diwan/)** | [شرحها](https://siteq8.github.io/Diwan/about/ar/)
+<!-- /film-ar -->
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+في تمارين فصل إدارة المخاطر من كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/) سجل مخاطر يعده القارئ ومصفوفة من خمسة في خمسة، وكلاهما هنا ينتظر أن يملأه، أما فئات NIST CSF فمع الفصل الرابع، وسجل الحوادث وخطة العمل مع الفصل الخامس عشر.
 
-أمثلة المخاطر والسياسات محفوظة في ديوان لشركة واحدة متخيلة، فتعدل كلها إذا تغير إطار أو حكم، وتأخذ الطبعة التالية أمثلتها منه.
-
-- سجل مخاطر بمصفوفة خمسة في خمسة، يحل فيه القارئ تمارين الفصل بأرقامه (الفصل 3، إدارة المخاطر)
-- فئات إطار NIST CSF 2.0 وعددها 22، يعطي القارئ كلا منها درجة فيعرف مستوى برنامجه (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
-- تقرير قصير يرفع إلى الإدارة، يكتب من السجلات كما هي اليوم (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
-- سجل حوادث وخطة عمل، يربط القارئ فيهما كل إجراء بالحادثة التي أوجبته (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
-
-في [صفحة عن الأداة](https://siteq8.github.io/Diwan/about/ar/) موضع كل إضافة من فصول الكتاب.
+ديوان من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 
