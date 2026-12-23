@@ -706,6 +706,7 @@ dialog.box::backdrop { background: var(--veil); }
     box.querySelector('form').addEventListener('submit', (e) => {
       const d = Object.fromEntries(new FormData(e.target).entries());
       if (old) Object.assign(old, d); else S[kind].push(Object.assign({ id: uid(), created: day() }, d));
+      if (kind === 'risks' && cell) cell = isOpen(d) ? [+d.likelihood, +d.impact] : null;      // the matrix follows the risk to its new square, and a closed one has none
       keep(upper(r.one) + ' saved'); show();
     });
     box.showModal();
